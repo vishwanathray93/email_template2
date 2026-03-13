@@ -8,9 +8,9 @@ const path = require("path");
 const app = express();
 app.use(bodyParser.json());
 
-const storeHash = "jlmaubflvk";
-const clientId = "1xri2jg0l7ptjlvel551842gcpsmqg";
-const accessToken = "cvdi06560nkblk5b3heaqbe0gt7i0ym";
+const storeHash = "";
+const clientId = "";
+const accessToken = "";
 
 const v3Headers = {
   "X-Auth-Client": clientId,
@@ -277,4 +277,5 @@ const PORT = 5000;
 
 app.listen(PORT,()=>{
 console.log("Refund webhook server running on port",PORT);
+
 });
