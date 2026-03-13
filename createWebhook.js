@@ -1,11 +1,11 @@
 const axios = require("axios");
 
 const storeHash = "jlmaubflvk";
-const clientId = "1xri2jg0l7ptjlvel551842gcpsmqg";
-const accessToken = "cvdi06560nkblk5b3heaqbe0gt7i0ym";
+const clientId = "";
+const accessToken = "";
 
 // ngrok / public URL
-const destinationUrl = "https://b475-2405-201-4018-90a7-a4df-5daa-f4d6-addb.ngrok-free.app/order-events";
+const destinationUrl = "";
 
 const api = axios.create({
   baseURL: `https://api.bigcommerce.com/stores/${storeHash}/v3`,
@@ -38,5 +38,6 @@ async function createRefundWebhook() {
 
   }
 }
+
 
 createRefundWebhook();
